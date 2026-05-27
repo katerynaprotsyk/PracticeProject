@@ -1,0 +1,34 @@
+.catalog-section {
+  padding: 0 5%;
+  margin-top: 64px;
+}
+
+.catalog-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1;
+  text-align: center;
+  color: #FFFFFF;
+  margin: 0 0 75px 0;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(296px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .catalog-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .catalog-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+}

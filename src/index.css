@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+@font-face {
+  font-family: 'Avenir Next Cyr';
+  src: url('/fonts/AvenirNextCyr-Medium.woff') format('woff'); 
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap; 
+}
+
+@font-face {
+  font-family: 'Avenir Next Cyr';
+  src: url('/fonts/AvenirNextCyr-Demi.woff') format('woff'); 
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  color: #FFFFFF;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+  max-width: 100vw;
+}

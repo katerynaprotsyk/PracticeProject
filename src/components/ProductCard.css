@@ -1,0 +1,128 @@
+.product-card {
+  width: 296px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.product-image {
+  width: 296.35px;
+  height: 295px;
+  border-radius: 12.36px;
+  object-fit: cover;
+}
+
+.product-name {
+  margin-top: 18px;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1;
+  text-align: center;
+}
+
+.product-weight {
+  margin-top: 8px;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1;
+  text-align: center;
+  opacity: 0.4;
+}
+
+.product-action {
+  margin-top: 18px;
+  width: 296px;
+  height: 67px;
+  position: relative;
+}
+
+.action-default-hover {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.price-text {
+  font-weight: 600;
+  font-size: 18px;
+  transition: opacity 0.3s ease;
+}
+
+.add-btn-hover {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #FFFFFF;
+  border-radius: 63px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 16px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background-color: #000000;
+}
+
+.product-action:hover .price-text {
+  opacity: 0;
+}
+
+.product-action:hover .add-btn-hover {
+  opacity: 1;
+}
+
+.action-added {
+  width: 100%;
+  height: 100%;
+  border: 2px solid #FFFFFF;
+  border-radius: 63px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  cursor: default;
+}
+
+.action-added b {
+  font-weight: 600;
+}
+
+.check-icon {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 768px) {
+  .product-card {
+    width: 100%;
+    max-width: 344px;
+  }
+
+  .product-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .product-name {
+    font-size: 20px;
+    margin-top: 24px;
+  }
+
+  .product-weight {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  .product-action {
+    width: 100%;
+    max-width: 296px;
+    margin-top: 20px;
+  }
+}

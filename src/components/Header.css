@@ -1,0 +1,255 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 35px 5% 20px 5%;
+  position: sticky;
+  top: 0;
+  background-color: #000000;
+  z-index: 3000;
+}
+
+.logo {
+  width: 114px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  transition: opacity 0.3s;
+}
+
+.nav-menu a:hover {
+  opacity: 0.7;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.burger-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.burger-text {
+  color: #FFFFFF;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 0.92;
+  text-transform: none;
+}
+
+.burger-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.burger-icon span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #FFFFFF;
+  border-radius: 0;
+}
+
+.cart-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 117px;
+  height: 27px;
+  border-radius: 21px;
+  border: 1px solid #FFFFFF;
+  background: transparent;
+  padding: 0 8px 0 3px;
+  cursor: pointer;
+}
+
+.cart-badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 19px;
+  height: 19px;
+  background-color: #D71515;
+  border-radius: 50%;
+  color: #EBF4E1;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.cart-sum {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 3000;
+    background-color: #000;
+  }
+
+  .logo {
+    width: 75px;
+    height: 48px;
+  }
+
+  .nav-menu {
+    display: none;
+  }
+
+  .desktop-cart-btn {
+    display: none;
+  }
+
+  .burger-btn {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .cart-btn {
+    display: flex;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    background-color: #000000;
+    border: 1px solid #FFFFFF;
+    width: auto;
+    height: auto;
+    padding: 8px 12px;
+    border-radius: 40px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.6);
+    gap: 8px;
+  }
+
+  .cart-sum {
+    font-size: 14px;
+  }
+
+  .cart-badge {
+    width: 22px;
+    height: 22px;
+    font-size: 12px;
+  }
+
+  body.cart-open-modal .cart-btn,
+  body.menu-open .cart-btn {
+    display: none;
+  }
+
+  .mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #000000;
+    z-index: 2500;
+    padding-top: 110px;
+    box-sizing: border-box;
+  }
+
+  .mobile-menu-content {
+    padding-left: 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu-cart-btn {
+    background: transparent;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    border-radius: 21px;
+    padding: 4px 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+  }
+
+  .menu-nav-links {
+    margin-top: 19px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 50px;
+  }
+
+  .menu-nav-links a {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+  }
+
+  .menu-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .menu-email {
+    color: #F3BA4F;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+  }
+
+  .menu-phone {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 18px;
+    text-decoration: none;
+  }
+
+  .menu-socials {
+    margin-top: 75px;
+    display: flex;
+    align-items: center;
+  }
+
+  .soc-icon-in {
+    width: 21.69px;
+    height: 20.48px;
+    margin-right: 43.4px;
+  }
+
+  .soc-icon-inst {
+    width: 20.48px;
+    height: 20.48px;
+    margin-right: 44.6px;
+  }
+
+  .soc-icon-f {
+    width: 10.84px;
+    height: 20.48px;
+  }
+}
